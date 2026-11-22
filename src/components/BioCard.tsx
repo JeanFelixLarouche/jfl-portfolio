@@ -16,12 +16,12 @@ export default function BioCard() {
   return (
     <Card sx={{ width: 420, maxWidth: "100%", boxShadow: "lg" }}>
       <CardContent sx={{ alignItems: "center", textAlign: "center" }}>
-        <Avatar src="./Raison.jpg" sx={{ "--Avatar-size": "5rem" }} />
-        <Typography level="title-lg">JF Larouche</Typography>
+        <Avatar src="./ProfilePic.jpg" sx={{ "--Avatar-size": "5rem" }} />
+        <Typography level="title-lg">Jean-Félix Larouche</Typography>
         <Typography level="body-sm" sx={{ maxWidth: "38ch" }}>
-          Salut! Je suis un étudiant en génie informatique à l'Université de
-          Sherbrooke qui aime bien créer des trucs cool quand il a le temps.
-          Merci de visiter ma page!
+          Salut! Je suis un.e étudiant.e en génie informatique à l'Université de
+          Sherbrooke qui aime bien créer des trucs cool quand iel a le temps.
+          Merci de visiter mon site!
         </Typography>
         <Box
           sx={{
@@ -53,7 +53,7 @@ export default function BioCard() {
           </IconButton>
           <IconButton
             component="a"
-            href="https://linkedin.com/in/jean-félix-larouche-b11b66257"
+            href="https://linkedin.com/in/jean-félix-larouche"
             target="_blank"
             size="sm"
             variant="plain"
