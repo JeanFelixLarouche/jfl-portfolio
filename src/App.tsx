@@ -25,10 +25,10 @@ function App() {
             Événements
           </Typography>
         </Box>
-        <EventCard title="Shacks UdeS 2025" primaryColor="#3e601b" secondaryColor="#8b5104" />
-        <EventCard title="DCI Summer Camp 2026" primaryColor="#ee791a" secondaryColor="#3e4b25" />
-        <EventCard title="JDIS Games 2026" primaryColor="#81d8e6" secondaryColor="#dc7739" />
         <EventCard title="Coveo Blitz 2027" primaryColor="#170d06" secondaryColor="#ffd767" />
+        <EventCard title="JDIS Games 2026" primaryColor="#81d8e6" secondaryColor="#dc7739" />
+        <EventCard title="DCI Summer Camp 2026" primaryColor="#ee791a" secondaryColor="#3e4b25" />
+        <EventCard title="Shacks UdeS 2025" primaryColor="#3e601b" secondaryColor="#8b5104" />
       </div>
       <footer className="foot">
         <p>© {new Date().getFullYear()} JF Larouche Portfolio</p>
