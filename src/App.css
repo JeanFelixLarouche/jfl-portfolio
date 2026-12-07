@@ -1,4 +1,4 @@
-.App-header {
+.head {
   background-color: #eeeeee;
   min-height: 40vh;
   display: flex;
@@ -9,9 +9,9 @@
   color: white;
 }
 
-.App-body {
+.upper {
   background-color: #eeeeee;
-  min-height: 80vh;
+  min-height: 40vh;
   max-width: 100vw;
   display: flex;
   flex-direction: row;
@@ -21,7 +21,19 @@
   color: white;
 }
 
-.App-footer {
+.lower {
+  background-color: #eeeeee;
+  min-height: 80vh;
+  max-width: 100vw;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.foot {
   background-color: #110c14;
   min-height: 10vh;
   display: flex;

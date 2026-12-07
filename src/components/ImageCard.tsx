@@ -12,15 +12,15 @@ export default function ImageTextCard({
   link?: string;
 }) {
   return (
-    <Box sx={{ p: 4, display: "flex", justifyContent: "center" }}>
+    <Box sx={{ p: 3, width: "30%", height: 120, display: "flex", justifyContent: "center" }}>
       <Card
         component={link ? "a" : "div"}
         href={link}
         target="_blank"
         variant="outlined"
         sx={{
-          width: 420,
-          height: 120,
+          width: "100%",
+          height: "100%",
           display: "flex",
           flexDirection: "row",
           overflow: "hidden",
