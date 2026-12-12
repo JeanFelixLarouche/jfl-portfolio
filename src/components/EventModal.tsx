@@ -3,14 +3,18 @@ import { Box, Modal, Typography } from "@mui/joy";
 
 export default function EventModal({
   title,
-  paragraph,
+  general,
+  theme,
+  personal,
   primaryColor,
   secondaryColor,
   open,
   handleClose
 }: {
   title: string;
-  paragraph: string;
+  general: string;
+  theme: string;
+  personal: string;
   primaryColor: string;
   secondaryColor: string;
   open: boolean;
@@ -52,7 +56,9 @@ export default function EventModal({
             <Typography level="h2" textAlign={"center"} textColor={secondaryColor}>{title}</Typography>
             <img width={40} height={40} onClick={handleClose} src="../x.png"></img>
           </Box>
-          <Typography id="modal-modal-description" textColor={secondaryColor} sx={{ mt: 2 }}>{paragraph}</Typography>
+          <Typography id="modal-modal-description" textColor={secondaryColor} sx={{ mt: 2 }}>{general}</Typography>
+          <Typography id="modal-modal-description" textColor={secondaryColor} sx={{ mt: 2 }}>{theme}</Typography>
+          <Typography id="modal-modal-description" textColor={secondaryColor} sx={{ mt: 2 }}>{personal}</Typography>
       </Box>
     </Modal>
   )

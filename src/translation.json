@@ -32,39 +32,55 @@
         "en" : ""
     },
     "cb_2027_personal" : {
-
-    },
-    "coveo_blitz_general" : {
         "fr" : "",
         "en" : ""
     },
-    "cb_2027_theme" : {
+    "united_ctf_general" : {
         "fr" : "",
         "en" : ""
     },
-    "cb_2027_personal" : {
-
-    },
-    "coveo_blitz_general" : {
+    "uctf_2026_theme" : {
         "fr" : "",
         "en" : ""
     },
-    "cb_2027_theme" : {
+    "uctf_2026_personal" : {
         "fr" : "",
         "en" : ""
     },
-    "cb_2027_personal" : {
-
-    },
-    "coveo_blitz_general" : {
+    "jdis_games_general" : {
         "fr" : "",
         "en" : ""
     },
-    "cb_2027_theme" : {
+    "jg_2026_theme" : {
         "fr" : "",
         "en" : ""
     },
-    "cb_2027_personal" : {
-
+    "jg_2026_personal" : {
+        "fr" : "",
+        "en" : ""
+    },
+    "dci_summer_camp_general" : {
+        "fr" : "",
+        "en" : ""
+    },
+    "dsc_2026_theme" : {
+        "fr" : "",
+        "en" : ""
+    },
+    "dsc_2026_personal" : {
+        "fr" : "",
+        "en" : ""
+    },
+    "shacks_udes_general" : {
+        "fr" : "",
+        "en" : ""
+    },
+    "shacks_2025_theme" : {
+        "fr" : "",
+        "en" : ""
+    },
+    "shacks_2025_personal" : {
+        "fr" : "",
+        "en" : ""
     }
 }

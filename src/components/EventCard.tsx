@@ -4,12 +4,16 @@ import { useState } from "react";
 
 export default function EventCard({
   title,
-  paragraph,
+  general,
+  theme,
+  personal,
   primaryColor,
   secondaryColor,
 }: {
   title: string;
-  paragraph: string;
+  general: string;
+  theme: string;
+  personal: string;
   primaryColor: string;
   secondaryColor: string;
 }) {
@@ -50,7 +54,7 @@ export default function EventCard({
           <Typography level="h2" textColor={secondaryColor}>{title}</Typography>
         </CardContent>
       </Card>
-      <EventModal open={open} handleClose={handleClose} primaryColor={primaryColor} secondaryColor={secondaryColor} title={title} paragraph={paragraph}/>
+      <EventModal open={open} handleClose={handleClose} primaryColor={primaryColor} secondaryColor={secondaryColor} title={title} general={general} theme={theme} personal={personal}/>
     </Box>
   );
 }
