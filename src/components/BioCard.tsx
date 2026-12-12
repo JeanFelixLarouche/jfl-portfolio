@@ -11,17 +11,19 @@ import CardActions from "@mui/joy/CardActions";
 import IconButton from "@mui/joy/IconButton";
 import Typography from "@mui/joy/Typography";
 import SvgIcon from "@mui/joy/SvgIcon";
+import translations from "../translation.json";
 
 export default function BioCard() {
+  
+  const lang = localStorage.getItem("lang");
+
   return (
     <Card sx={{ width: 420, maxWidth: "100%", boxShadow: "lg" }}>
       <CardContent sx={{ alignItems: "center", textAlign: "center" }}>
         <Avatar src="./ProfilePic.jpg" sx={{ "--Avatar-size": "5rem" }} />
-        <Typography level="title-lg">Jean-Félix Larouche • iel</Typography>
+        <Typography level="title-lg">Jean-Félix Larouche • {lang == "en" ? translations.pronouns.en : translations.pronouns.fr}</Typography>
         <Typography level="body-sm" sx={{ maxWidth: "38ch" }}>
-          Salut! Je suis un.e étudiant.e en génie informatique à l'Université de
-          Sherbrooke qui aime bien créer des trucs cool quand iel a le temps.
-          Merci de visiter mon site!
+          {lang == "en" ? translations.bio.en : translations.bio.fr}
         </Typography>
         <Box
           sx={{
@@ -70,7 +72,7 @@ export default function BioCard() {
             sx={{ bgcolor: "background.surface" }}
           >
             <Button component="a" href="mailto:larouche.jeanfelx@gmail.com">
-              Me contacter
+              {lang == "en" ? translations.contact_me.en : translations.contact_me.fr}
             </Button>
           </ButtonGroup>
         </CardActions>

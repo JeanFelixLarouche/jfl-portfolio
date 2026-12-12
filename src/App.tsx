@@ -21,13 +21,13 @@ function App() {
             mt: 2,
           }}>
           <Typography level="h1">
-            Projets
+            {lang == "en" ? translations.projects.en : translations.projects.fr}
           </Typography>
         </Box>
         <div className="projects">
         <ImageTextCard title="Carrefour 360" link="https://drone360.jflarouche.ca/" imageUrl="./Drone.png" color="#cfcfcf" />
 	      <ImageTextCard title="EBock" link="https://ebock.shop" imageUrl="./EBock.png" color="#BC91FF" />
-        <ImageTextCard title="Coming soon..." link="" imageUrl="./stopwatch.png" color="#ffffff" />
+        <ImageTextCard title={lang == "en" ? translations.coming_soon.en : translations.coming_soon.fr} link="" imageUrl="./stopwatch.png" color="#ffffff" />
         </div>
       </div>
       <div className="lower">
@@ -37,7 +37,7 @@ function App() {
             mt: 2,
           }}>
           <Typography level="h1">
-            Événements
+            {lang == "en" ? translations.events.en : translations.events.fr}
           </Typography>
         </Box>
         <EventCard title="Coveo Blitz 2027" general={lang == "en" ? translations.coveo_blitz_general.en : translations.coveo_blitz_general.fr} theme={lang == "en" ? translations.cb_2027_theme.en : translations.cb_2027_theme.fr} personal={lang == "en" ? translations.cb_2027_personal.en : translations.cb_2027_personal.fr} primaryColor="#170d06" secondaryColor="#ffd767" />

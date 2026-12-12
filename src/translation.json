@@ -20,20 +20,20 @@
         "en" : "Events"
     },
     "coming_soon" : {
-        "fr" : "Événements",
-        "en" : "Events"
+        "fr" : "À venir...",
+        "en" : "Coming soon..."
     },
     "coveo_blitz_general" : {
-        "fr" : "Coveo Blitz est une compétition de programmation d'algorithmes conçue et organisée par Coveo qui fait s'affronter des équipes d'étudiant.es collégiaux et universitaires. L'inscription des équipes comprend un premier défi à relever avec un classement en temps réel pour se comparer aux autres équipes qui souhaitent se qualifier ou simplement participer au défi. La compétition met en affrontement direct les équipes.",
-        "en" : ""
+        "fr" : "Coveo Blitz est une compétition de programmation d'algorithmes conçue et organisée par Coveo qui fait s'affronter des équipes d'étudiant.es collégiaux et universitaires. L'inscription des équipes comprend un premier défi à relever avec un classement en temps réel pour se comparer aux autres équipes qui souhaitent se qualifier ou simplement participer au défi. La compétition met en affrontement direct les équipes jusqu'à des phases finales à la fin de la journée.",
+        "en" : "Coveo Blitz is an algorithm programming competition created and organized by Coveo that pits teams of college and university students against each other. Signing up for the competition includes a small challenge to beat with a real-time leaderboard that lets teams compare their best run with the other teams that also want to qualify or simply take on the registration challenge. The competition is built around direct confrontation between teams up to the finals, where only the best teams remain."
     },
     "cb_2027_theme" : {
         "fr" : "Édition 2027 : Les dinosaures! Les équipes doivent causer l'extinction des dinosaures de la manière la plus efficace possible. Une carte est générée pendant la partie et des vagues de dinosaures inconnues apparaîssent à une fréquence définie et se déplacent dessus. L'arsenal de l'équipe est composé de météorites et d'éruptions volcaniques qui pourront s'abbatre sur les dinosaures qui cherchent à éviter ces dangers et continuer à progresser sur la carte. Il faut éliminer les plus grands groupes le plus rapidement possible afin d'obtenir un nombre important de points. Chaque espèce a son comportement et la carte peut être faite de différent biômes, les algorithmes doivent donc s'adapter automatiquement à cette réalité évolutive.",
-        "en" : ""
+        "en" : "For 2027 : Dinosaurs! Teams must trigger the extinction of the dinosaurs in the most efficient way possible. During the game, a map is generated and waves of unknown dinosaurs spawn regularly and move on it. The team has access to meteors and volcanoes that can be unleashed on the dinosaurs, which are programmed to avoid those attacks and keep moving through the map as it goes forward. Teams have to kill the biggest groups of dinosaurs as fast as possible to get the most points out of it. Each species has its own behavior and the map can be made up of multiple biomes. The algorithms developed have to automatically adapt in the best way possible to this constant evolution."
     },
     "cb_2027_personal" : {
         "fr" : "Ressenti personnel : À venir suite à l'événement...",
-        "en" : ""
+        "en" : "Personal feedback : Will be available after the event..."
     },
     "united_ctf_general" : {
         "fr" : "UnitedCTF est une compétition universitaire en cybersécurité de type CTF (Capture The Flag), réalisée par une collaboration entre plusieurs clubs informatiques universitaires (DCIÉTS, JDIS, Hexploit Alliance, CSIUL, PolyCyber, RHUM). La compétition s'étend sur une semaine et est réalisée en ligne. Le but est donc d'obtenir le plus de points possibles avant la fin de la semaine en résolvant les défis pour soumettre les drapeaux qui sont dissimulés.",
