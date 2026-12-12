@@ -1,22 +1,33 @@
-import { Card, CardContent, Typography, Box, AspectRatio } from "@mui/joy";
+import { Card, CardContent, Typography, Box } from "@mui/joy";
+import EventModal from "./EventModal";
+import { useState } from "react";
 
 export default function EventCard({
   title,
+  paragraph,
   primaryColor,
   secondaryColor,
 }: {
   title: string;
+  paragraph: string;
   primaryColor: string;
   secondaryColor: string;
 }) {
+
+  const [open, setOpen] = useState(false);
+
+  const handleOpen = () => setOpen(true);
+
+  const handleClose = () => setOpen(false);
+
   return (
     <Box sx={{ m: 4, width: "90%", height: 40, display: "flex", justifyContent: "center" }}>
       <Card
-        component="div" 
+        component="button" 
         variant="outlined"
         sx={{
           width: "100%",
-          height: 40,
+          height: 80,
           display: "flex",
           flexDirection: "row",
           overflow: "hidden",
@@ -25,6 +36,7 @@ export default function EventCard({
           borderWidth: 3,
           textDecoration: "none",
         }}
+        onClick={handleOpen}
       >
         <CardContent
           sx={{
@@ -38,6 +50,7 @@ export default function EventCard({
           <Typography level="h2" textColor={secondaryColor}>{title}</Typography>
         </CardContent>
       </Card>
+      <EventModal open={open} handleClose={handleClose} primaryColor={primaryColor} secondaryColor={secondaryColor} title={title} paragraph={paragraph}/>
     </Box>
   );
 }
