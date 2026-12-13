@@ -23,6 +23,7 @@ export default function ImageCard({
           height: "100%",
           display: "flex",
           flexDirection: "row",
+          justifyContent: "center",
           backgroundColor: color,
           borderColor: "#222222",
           borderWidth: 3,
