@@ -1,17 +1,6 @@
-import * as React from "react";
-import Avatar from "@mui/joy/Avatar";
-import Chip from "@mui/joy/Chip";
-import Box from "@mui/joy/Box";
-import Button from "@mui/joy/Button";
-import ButtonGroup from "@mui/joy/ButtonGroup";
-import Card from "@mui/joy/Card";
-import CardContent from "@mui/joy/CardContent";
-import CardOverflow from "@mui/joy/CardOverflow";
-import CardActions from "@mui/joy/CardActions";
-import IconButton from "@mui/joy/IconButton";
-import Typography from "@mui/joy/Typography";
-import SvgIcon from "@mui/joy/SvgIcon";
+import {Avatar, Box, Button, ButtonGroup, Card, CardContent, CardOverflow, CardActions, IconButton, Typography} from "@mui/joy";
 import translations from "../translation.json";
+
 
 export default function BioCard() {
   
@@ -21,9 +10,9 @@ export default function BioCard() {
     <Card sx={{ width: 420, maxWidth: "100%", boxShadow: "lg" }}>
       <CardContent sx={{ alignItems: "center", textAlign: "center" }}>
         <Avatar src="./ProfilePic.jpg" sx={{ "--Avatar-size": "5rem" }} />
-        <Typography level="title-lg">Jean-Félix Larouche • {lang == "en" ? translations.pronouns.en : translations.pronouns.fr}</Typography>
+        <Typography level="title-lg">Jean-Félix Larouche • {lang === "en" ? translations.pronouns.en : translations.pronouns.fr}</Typography>
         <Typography level="body-sm" sx={{ maxWidth: "38ch" }}>
-          {lang == "en" ? translations.bio.en : translations.bio.fr}
+          {lang === "en" ? translations.bio.en : translations.bio.fr}
         </Typography>
         <Box
           sx={{
@@ -72,7 +61,7 @@ export default function BioCard() {
             sx={{ bgcolor: "background.surface" }}
           >
             <Button component="a" href="mailto:larouche.jeanfelx@gmail.com">
-              {lang == "en" ? translations.contact_me.en : translations.contact_me.fr}
+              {lang === "en" ? translations.contact_me.en : translations.contact_me.fr}
             </Button>
           </ButtonGroup>
         </CardActions>
