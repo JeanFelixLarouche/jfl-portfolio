@@ -38,10 +38,13 @@ export default function EventModal({
     top: '50%',
     left: '50%',
     transform: 'translate(-50%, -50%)',
-    width: "60%",
+    width: "50%",
+    height: "50%",
     bgcolor: primaryColor,
     border: `2px solid ${secondaryColor}`,
     animation: `${fadeUp} 0.5s ease-out forwards`,
+    overflow: "auto",
+    display: "block",
     p: 4,
   };
 
@@ -54,7 +57,7 @@ export default function EventModal({
           <Box sx={{ display: 'flex', justifyContent: 'space-between'}}>
             <Box></Box>
             <Typography level="h2" textAlign={"center"} textColor={secondaryColor}>{title}</Typography>
-            <img width={40} height={40} onClick={handleClose} src="../x.png"></img>
+            <img alt="Button to close the modal" width={40} height={40} onClick={handleClose} src="../x.png"></img>
           </Box>
           <Typography id="modal-modal-description" textColor={secondaryColor} sx={{ mt: 2 }}>{general}</Typography>
           <Typography id="modal-modal-description" textColor={secondaryColor} sx={{ mt: 2 }}>{theme}</Typography>

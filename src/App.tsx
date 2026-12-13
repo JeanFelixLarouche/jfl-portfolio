@@ -2,17 +2,20 @@ import { Box, Typography } from "@mui/joy";
 import "./App.css";
 import BioCard from "./components/BioCard";
 import EventCard from "./components/EventCard";
-import ImageTextCard from "./components/ImageCard";
+import ImageCard from "./components/ImageCard";
 import translations from "./translation.json";
+import { useState } from "react";
+import LanguageButton from "./components/LanguageButton";
 
 function App() {
 
-  const lang = localStorage.getItem("lang")
+  const [lang, setLang] = useState(localStorage.getItem("lang") || "fr");
 
   return (
     <div className="App">
-      <header className="head">
-        <BioCard />
+      <header className="header">
+        <BioCard lang={lang} />
+        <LanguageButton lang={lang} setLang={setLang} />
       </header>
       <div className="upper">
         <Box sx={{
@@ -25,9 +28,9 @@ function App() {
           </Typography>
         </Box>
         <div className="projects">
-        <ImageTextCard title="Carrefour 360" link="https://drone360.jflarouche.ca/" imageUrl="./Drone.png" color="#cfcfcf" />
-	      <ImageTextCard title="EBock" link="https://ebock.shop" imageUrl="./EBock.png" color="#BC91FF" />
-        <ImageTextCard title={lang === "en" ? translations.coming_soon.en : translations.coming_soon.fr} link="" imageUrl="./stopwatch.png" color="#ffffff" />
+        <ImageCard title="Carrefour 360" link="https://drone360.jflarouche.ca/" imageUrl="./Drone.png" color="#cfcfcf" />
+	      <ImageCard title="EBock" link="https://ebock.shop" imageUrl="./EBock.png" color="#BC91FF" />
+        <ImageCard title={lang === "en" ? translations.coming_soon.en : translations.coming_soon.fr} link="" imageUrl="./stopwatch.png" color="#ffffff" />
         </div>
       </div>
       <div className="lower">
@@ -46,7 +49,7 @@ function App() {
         <EventCard title="DCI Summer Camp 2026" general={lang === "en" ? translations.dci_summer_camp_general.en : translations.dci_summer_camp_general.fr} theme={lang === "en" ? translations.dsc_2026_theme.en : translations.dsc_2026_theme.fr} personal={lang === "en" ? translations.dsc_2026_personal.en : translations.dsc_2026_personal.fr} primaryColor="#ee791a" secondaryColor="#3e4b25" />
         <EventCard title="Shacks UdeS 2025" general={lang === "en" ? translations.shacks_udes_general.en : translations.shacks_udes_general.fr} theme={lang === "en" ? translations.shacks_2025_theme.en : translations.shacks_2025_theme.fr} personal={lang === "en" ? translations.shacks_2025_personal.en : translations.shacks_2025_personal.fr} primaryColor="#3e601b" secondaryColor="#c07616" />
       </div>
-      <footer className="foot">
+      <footer className="footer">
         <p>© {new Date().getFullYear()} JF Larouche Portfolio</p>
       </footer>
     </div>

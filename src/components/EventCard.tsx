@@ -17,7 +17,6 @@ export default function EventCard({
   primaryColor: string;
   secondaryColor: string;
 }) {
-
   const [open, setOpen] = useState(false);
 
   const handleOpen = () => setOpen(true);
@@ -25,9 +24,9 @@ export default function EventCard({
   const handleClose = () => setOpen(false);
 
   return (
-    <Box sx={{ m: 4, width: "90%", height: 40, display: "flex", justifyContent: "center" }}>
+    <Box sx={{ m: 2, width: "90%", display: "flex", justifyContent: "center" }}>
       <Card
-        component="button" 
+        component="button"
         variant="outlined"
         sx={{
           width: "100%",
@@ -51,10 +50,21 @@ export default function EventCard({
             justifyContent: "center",
           }}
         >
-          <Typography level="h2" textColor={secondaryColor}>{title}</Typography>
+          <Typography level="h2" textColor={secondaryColor}>
+            {title}
+          </Typography>
         </CardContent>
       </Card>
-      <EventModal open={open} handleClose={handleClose} primaryColor={primaryColor} secondaryColor={secondaryColor} title={title} general={general} theme={theme} personal={personal}/>
+      <EventModal
+        open={open}
+        handleClose={handleClose}
+        primaryColor={primaryColor}
+        secondaryColor={secondaryColor}
+        title={title}
+        general={general}
+        theme={theme}
+        personal={personal}
+      />
     </Box>
   );
 }
