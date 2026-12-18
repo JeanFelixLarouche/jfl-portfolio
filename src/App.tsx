@@ -29,7 +29,8 @@ function App() {
         </Box>
         <div className="projects">
         <ImageCard title="Carrefour 360" link="https://drone360.jflarouche.ca/" imageUrl="./Drone.png" color="#cfcfcf" />
-	      <ImageCard title="EBock" link="https://ebock.shop" imageUrl="./EBock.png" color="#BC91FF" />
+	      <ImageCard title="EBock" link="https://ebock.shop" imageUrl="./EBock.png" color="#bc91ff" />
+        <ImageCard title="Guitar Hero (S2-P04)" link="https://jeu-guitare.jflarouche.ca" imageUrl="./GH.png" color="#b1bbd6" />
         <ImageCard title={lang === "en" ? translations.coming_soon.en : translations.coming_soon.fr} link="" imageUrl="./stopwatch.png" color="#ffffff" />
         </div>
       </div>
